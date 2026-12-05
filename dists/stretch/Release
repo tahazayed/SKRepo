@@ -3,7 +3,7 @@ Label: Screen Kiosk
 Suite: stable
 Codename: stretch
 Version: 3.0
-Date: Fri, 04 Dec 2026 14:05:15 UTC
+Date: Sat, 05 Dec 2026 14:05:22 UTC
 Architectures: armhf
 Components: main contrib non-free
 Description: Debian ARM packages hosted on tahazayed github repository
@@ -14,8 +14,8 @@ MD5Sum:
  d41d8cd98f00b204e9800998ecf8427e 0 contrib/binary-armhf/Packages
  7029066c27ac6f5ef18d660d5741979a 20 contrib/binary-armhf/Packages.gz
  b6e2280d4ee1cca955dbfde67e749fae 174 contrib/binary-armhf/Release
- cc91e4dce916730e7864289d8c5afa5d 649 non-free/binary-armhf/Packages
- d8002e75467336ee179e873c9f7100fe 451 non-free/binary-armhf/Packages.gz
+ b9a35f9e487596cb81a4427b31f0c2ee 649 non-free/binary-armhf/Packages
+ bd97fc16d6b1864b58bb6ea6f301ca1f 452 non-free/binary-armhf/Packages.gz
  41a865391b1a5bb7ddddc4799ec3f386 175 non-free/binary-armhf/Release
  d41d8cd98f00b204e9800998ecf8427e 0 non-free/debian-installer/binary-armhf/Packages
  7029066c27ac6f5ef18d660d5741979a 20 non-free/debian-installer/binary-armhf/Packages.gz
@@ -26,8 +26,8 @@ SHA1:
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 contrib/binary-armhf/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 contrib/binary-armhf/Packages.gz
  4ce34c8c8eec96100a0ef0445580201471fbd971 174 contrib/binary-armhf/Release
- 7ba7d9c7c3c6ad4a6f909e04fc90e6df7bf06e4e 649 non-free/binary-armhf/Packages
- c4c8ca7284c09312b485e47d871429c19e5caff9 451 non-free/binary-armhf/Packages.gz
+ 2c54b485ff50fa86fb5e931dcb90956ec3860fa0 649 non-free/binary-armhf/Packages
+ 9390f11faf0127400443e0e7fcdbc15b7d803e99 452 non-free/binary-armhf/Packages.gz
  039398fabb19c359987d03e2ba84b05af9f10da2 175 non-free/binary-armhf/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 non-free/debian-installer/binary-armhf/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 non-free/debian-installer/binary-armhf/Packages.gz
@@ -38,8 +38,8 @@ SHA256:
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 contrib/binary-armhf/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 contrib/binary-armhf/Packages.gz
  ff3c2249c382376b2d77d5c665487f39b2162bbe6ba79901a65c666802175e95 174 contrib/binary-armhf/Release
- 923e58908ca27ee6e6a5c5957a2dc27e16f95aad1627c243b3fc7bfbe7c5f477 649 non-free/binary-armhf/Packages
- f82bf3935c614e7c8074d58fabc9b51e4104e37524d54e4971e69c2289976bcc 451 non-free/binary-armhf/Packages.gz
+ 025033b0c244066ce72e0ab614e59840bab28a7a2c92ae840bca7f80c376b7bc 649 non-free/binary-armhf/Packages
+ adabfea2bf9adf91f150dcb123d1161fca6684758e00e898be0b55c19890e941 452 non-free/binary-armhf/Packages.gz
  8f9c045398240d301d7ec811b69e640c19fe6d28d2abe28ce37312154760c7f1 175 non-free/binary-armhf/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 non-free/debian-installer/binary-armhf/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 non-free/debian-installer/binary-armhf/Packages.gz
