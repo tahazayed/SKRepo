@@ -6,7 +6,7 @@ Label: Screen Kiosk
 Suite: stable
 Codename: stretch
 Version: 3.0
-Date: Fri, 11 Dec 2026 14:04:46 UTC
+Date: Sat, 12 Dec 2026 14:05:17 UTC
 Architectures: armhf
 Components: main contrib non-free
 Description: Debian ARM packages hosted on tahazayed github repository
@@ -17,8 +17,8 @@ MD5Sum:
  d41d8cd98f00b204e9800998ecf8427e 0 contrib/binary-armhf/Packages
  7029066c27ac6f5ef18d660d5741979a 20 contrib/binary-armhf/Packages.gz
  b6e2280d4ee1cca955dbfde67e749fae 174 contrib/binary-armhf/Release
- 2f180dea4c3a9c37f07016a90fbbe4ae 651 non-free/binary-armhf/Packages
- e062737ccdfc4339833dcc5a9913270c 450 non-free/binary-armhf/Packages.gz
+ 299e9885d2907bc33207bf14b406ec6f 651 non-free/binary-armhf/Packages
+ a582b16d03d312add270b371025a1be8 449 non-free/binary-armhf/Packages.gz
  41a865391b1a5bb7ddddc4799ec3f386 175 non-free/binary-armhf/Release
  d41d8cd98f00b204e9800998ecf8427e 0 non-free/debian-installer/binary-armhf/Packages
  7029066c27ac6f5ef18d660d5741979a 20 non-free/debian-installer/binary-armhf/Packages.gz
@@ -29,8 +29,8 @@ SHA1:
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 contrib/binary-armhf/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 contrib/binary-armhf/Packages.gz
  4ce34c8c8eec96100a0ef0445580201471fbd971 174 contrib/binary-armhf/Release
- 4992530f6498b7da13a508ef238d396d101bff1f 651 non-free/binary-armhf/Packages
- 21ae65fc718196c0fbc4f5ed010eff5287829d1e 450 non-free/binary-armhf/Packages.gz
+ 6c0269555261182121c47e62cda4a62145b2918e 651 non-free/binary-armhf/Packages
+ 16754f242202e14acc82c2a8f1f5d24f94d573f7 449 non-free/binary-armhf/Packages.gz
  039398fabb19c359987d03e2ba84b05af9f10da2 175 non-free/binary-armhf/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 non-free/debian-installer/binary-armhf/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 non-free/debian-installer/binary-armhf/Packages.gz
@@ -41,24 +41,24 @@ SHA256:
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 contrib/binary-armhf/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 contrib/binary-armhf/Packages.gz
  ff3c2249c382376b2d77d5c665487f39b2162bbe6ba79901a65c666802175e95 174 contrib/binary-armhf/Release
- 0723f56e54204aebb70ced60f9d56cfb83a98ef59f5ac7aafb9099b08d3e46c9 651 non-free/binary-armhf/Packages
- 9641a15cbf9414b52ec2f1c5fe4f541d542b9fccd1ca1810228541ef027c5468 450 non-free/binary-armhf/Packages.gz
+ ef5c9162bdfc543f2a0b22f9eb70bc561ce5a8106c634e523a01b267edc4f5b5 651 non-free/binary-armhf/Packages
+ 11ed2b694a352320aaf774eed60bff7dec1a38893e9f89b6c55ec3f7b170a416 449 non-free/binary-armhf/Packages.gz
  8f9c045398240d301d7ec811b69e640c19fe6d28d2abe28ce37312154760c7f1 175 non-free/binary-armhf/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 non-free/debian-installer/binary-armhf/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 non-free/debian-installer/binary-armhf/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEm++xqDYbgpwSAanu0BFo5P/JMBkFAmscAv8ACgkQ0BFo5P/J
-MBmwfg//USWH9UHRUAaejX6/UBZyqHukbMdwFL8Zpnt08dXDMq8KMtpVRKBqfxlF
-hMYim7Xy0GHdodX+vsONr1tW4tP/FNZfZsBlsMtoPUZnxQ8pNnS+KcPwQk2tMvn8
-pFFTTDsuhhfdfoTxX7zMBPXjj0RXuzH56d3JyycdZBA9AU3eGiJgEoJFUoZFaahM
-WsE6ysI2taf9i+S4RgqYaMjXxlc7CQxxndvL4lDMD766Dl8dUOKB6j2dUYCwPNGI
-Y8QisP6vwaD/usGxc/r9fpegt8idRWw65/pcgj98V+gNHQL95gvyMHfgIjBghwgN
-YiaxTlLrr8laLtwmh3cPlJmItmd07yo4F25hKEUoJLAzDNv92Aqi8cMYPWtnO3Ck
-BeIq9D1wwi8s56h5OF88AiD8EUV3b+Khn9yakMsSAWR46aL1riE3g36fJs1g2v27
-JO9jVTWhadeYNzXYFtlI+OKo1Qu/KwUxrlurv0st7O371Sc/FIC3pwNC9lCVg0R2
-vkNwfuwwTm5R2PsIZMQKfn2mRMGHiN5+alPw6eucXAAHSqKKL1W/WV1KWrJrQSWB
-k18eNlkhbIWmUPcDrP8rsQGgbJJ+27oYI+FTucQzh9kmBIdFOcxG3gSstE1M0cpB
-v9fR7N8X8SgOknXLKPTnlR0GT4+hjivTekwg0zFchZWDHlU2Rz0=
-=y1nA
+iQIzBAEBCgAdFiEEm++xqDYbgpwSAanu0BFo5P/JMBkFAmsdVJ4ACgkQ0BFo5P/J
+MBlKlRAAlecpvhWB1OIWckUZu6lz6fiCASLrfjhipbX9sFpL2A2L0j3IFs8ImzsZ
+ofILO7A/f0c0mRqLSNQoqdh0pMRQXH2pC62a8/G9ERp7L6Y7kt9n+UciQL751fIQ
+z7R6QeJNOMqnzDD9yjjZZPZrnIN7CSMfUIoGUklOELy8aImU4r3PQ3dN5hpQe25O
+2CWrhd5YwXyLwBoR5/m+iNUpU4A5RAHcfHNJcJ8dga+VLYagUlc0zqM/aSX4EAWt
+8ObuF2jv+NKLbJj9pDuyJyIGRaxQeXY4mCTp1zNQyBH5D6VwQdtzCpvK72YPlDw1
+efzVASdith9tz2IeHQMc246XuQhVglnv2hIzdav2NZ8rIBQo6rXRxYbBFhv6ERtZ
+YLW8rIxs6teUQc/Q+cfe1iN+CZWQpYOnEFyWVT6RhoryG21yoElcFbQ4mJYo2JEL
+9sdj6KEfEAVe9VLYtZ589L0FRH4yM/tXDy6KQjd20vaVWdzhDyxsslzW47G3UEho
+vMWfl1xClANrvQqzNIWAsiiFJA/QODq7Z3Hwdu4hYQ44Gn1fFBL+yoJtAbXxPov9
+UcChiURMlzq9JBI/honnXMvzLnhXekfOlbBEm79mZ4emFBZDqq+YXjOPmMOLC/HO
+6aZB35EblkyUlpfPzHXIY4FdRLUb1teEZ4WjnyavzEb8YBZkFiw=
+=8ccA
 -----END PGP SIGNATURE-----
