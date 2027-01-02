@@ -1,5 +1,5 @@
 Package: skdownloader
-Version: 0.27.11.20270101140358
+Version: 0.27.12.20270102140353
 Architecture: armhf
 Maintainer: Taha Elsayed <tahazayed@gmail.com>
 Installed-Size: 467
@@ -7,11 +7,11 @@ Pre-Depends: curl, aria2, sqlite3, bash, sudo
 Homepage: http://www.screenkisok.com/
 Priority: Standard
 Section: non-free
-Filename: pool/non-free/s/skdownloader/skdownloader_0.27.11.20270101140358_armhf.deb
-Size: 110592
-SHA256: 9eff3e7914b33d6fec6b5b5d803973d18156c1fca484fa7b874204b83c31dfe5
-SHA1: 7a54f78bc657b9df6b5822467c22b4c78b26e47a
-MD5sum: a3d4c6a9adf5c302444bfb67e04eea33
+Filename: pool/non-free/s/skdownloader/skdownloader_0.27.12.20270102140353_armhf.deb
+Size: 111132
+SHA256: 730267ee3f4752ca58b24e041c78f859b86f99b8e9285e6634e515abef668bd9
+SHA1: f5fa97d9edab11576527eecbd89f55a63bccbd69
+MD5sum: a2001e9394c284c7ebe5995901e9e35c
 Description: Hello this  a daemon service to download media for Screen Kiosk.
              Copyright 2017-2021 Taha Elsayed.
 
